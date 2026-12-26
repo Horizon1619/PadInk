@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/RELEASE-v3.0.0-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Release v3.0.0" />
   </a>
   <img src="https://img.shields.io/badge/WINDOWS_INK-NATIVE_PT__PEN-10b981?style=for-the-badge&logo=stylus&logoColor=white" alt="Native Windows Ink" />
-  <img src="https://img.shields.io/badge/PORTABLE-1.05_MB_SINGLE_EXE-0f172a?style=for-the-badge&logo=lightning&logoColor=34d399" alt="Portable 1.05 MB" />
+  <img src="https://img.shields.io/badge/PORTABLE-1.13_MB_SINGLE_EXE-0f172a?style=for-the-badge&logo=lightning&logoColor=34d399" alt="Portable 1.13 MB" />
   <a href="https://github.com/Horizon1619/PadInk/releases/latest">
     <img src="https://img.shields.io/github/downloads/Horizon1619/PadInk/total?style=for-the-badge&color=4f46e5&label=DOWNLOADS&logo=github&logoColor=white" alt="Latest Release Downloads" />
   </a>
@@ -37,7 +37,7 @@
 Drawing pads are expensive, fragile, and one more thing to carry to class or meetings. **PadInk** unlocks the **Windows Precision Touchpad** already built into your laptop—transforming it into a responsive, jitter-free **Windows Ink (`PT_PEN`) stylus** that works everywhere a real pen does.
 
 - **Zero Hardware to Buy**: Write lecture notes, solve calculus problems, annotate PDFs, and sketch diagrams directly from your laptop.
-- **Zero Bloat**: Launches instantly as a standalone portable Windows executable (~1.05 MB) with zero background installers or cloud dependencies.
+- **Zero Bloat**: Launches instantly as a standalone portable Windows executable (~1.13 MB) with zero background installers or cloud dependencies.
 - **Feels Like Ink, Not a Mouse**: Real-time stroke smoothing, palm rejection, and velocity-aware pressure turn rough trackpad motions into natural handwriting.
 
 ---
