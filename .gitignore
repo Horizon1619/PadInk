@@ -1,0 +1,38 @@
+# Local release artifacts (attached to GitHub Releases, never committed)
+dist/
+build/
+out/
+
+# Binaries & archives
+*.exe
+*.zip
+*.msix
+*.dll
+*.pdb
+*.res
+*.obj
+*.o
+
+# Source & build files (closed-source public repo)
+src/
+tests/
+packaging/
+*.cpp
+*.cc
+*.cxx
+*.c
+*.h
+*.hpp
+*.bat
+*.cmd
+*.yml
+*.yaml
+*.rc
+*.manifest
+CMakeLists.txt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
